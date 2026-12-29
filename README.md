@@ -1,7 +1,5 @@
 <div align="center">
-  <h1>Entre Marés</h1>
-  <p><strong>Jogo educativo de simulação em 2D sobre gestão costeira e cultura oceânica</strong></p>
-  <p><em>O mar dá pistas, a decisão? É sua.</em></p>
+  <img src="./preview/capa.jpeg" alt="Capa do jogo Entre Marés com o logo da Maré das Minas Game Jam" width="50%">
 </div>
 
 <div align="center">
@@ -19,11 +17,6 @@
 
 Em **Entre Marés**, o jogador assume a autoridade de um porto. A cada navio, com um manifesto de carga e informações incompletas, é preciso decidir quem entra e quem é recusado, observando a maré e protegendo o ecossistema costeiro. O jogo é gratuito e roda no navegador do computador. No celular também abre, mas com limitações.
 
-<div align="center">
-  <img src="./preview/capa.jpeg" alt="Capa do jogo Entre Marés com o logo da Maré das Minas Game Jam" width="100%">
-</div>
-
-<p align="center"><em>Um porto, três dias, muitas decisões.</em></p>
 
 ### Motivação
 
@@ -33,7 +26,7 @@ Mais do que ensinar conceitos isolados, o Entre Marés trabalha a **cultura oce�
 
 ### Equipe Purple Current
 
-**Mariana, Letícia, Raíssa** e **Anna** reuniram arte, programação, roteiro, UI/UX e som, com o apoio de mentores de áreas como programação, game design e biologia.
+Anna Júlia Sussai, Letícia Sergento, Mariana Prata Leite e Raíssa Patrícia da Silva reuniram arte, programação, roteiro, UI/UX e som, com o apoio de mentores de áreas como programação, game design e biologia.
 
 ## 📃 Funcionamento
 
@@ -117,4 +110,4 @@ Antes das decisões do tutorial, legendas e falas explicam os tipos de carga e s
 
 ---
 
-<p align="center"><em>Criado pela equipe Purple Current (Anna Júlia Sussai, Letícia Sergento, Mariana Prata Leite e Raíssa Patrícia da Silva) na Maré das Minas Game Jam 2026.</em></p>
+<p align="center"><em>Criado pela equipe Purple Current na Maré das Minas Game Jam 2026.</em></p>
